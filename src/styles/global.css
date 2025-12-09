@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+@theme {
+    colors: {
+        primary: 'var(--color-primary)',
+        'primary-light': 'var(--color-primary-light)',
+        cian: 'var(--color-cian)',
+        green: 'var(--color-green)',
+        'green-light': 'var(--color-green-light)',
+    }
+}
+
+:root {
+    /* Colores basados en el PDF de branding */
+    --color-primary-light: #FF9FCE; 
+    --color-primary: #FF007F; 
+    --color-cian: #00FFFF;
+    --color-green: #00FF00;
+    --color-green-light: #90EE90;
+}
